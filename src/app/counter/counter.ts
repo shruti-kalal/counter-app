@@ -6,6 +6,7 @@ import { Component } from '@angular/core';
   styleUrls: ['./counter.css']
 })
 export class CounterComponent {
+  set=1;
   count = 0;
   increment() { this.count++; }
   decrement() { if (this.count>0) this.count--; }
