@@ -1,0 +1,4 @@
+<h2>Counter: {{ count }}</h2>         <!-- interpolation -->
+<button (click)="decrement()" [disabled]="count===0">-</button>  <!-- event + property binding -->
+<button (click)="increment()">+</button>
+<button (click)="reset()">Reset</button>
